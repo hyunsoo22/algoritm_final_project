@@ -18,3 +18,7 @@ Thumbs.db
 .idea/
 *.swp
 *~
+
+pathfinding/demo/
+pathfinding/results.zip
+__pycache__/
